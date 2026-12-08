@@ -534,5 +534,14 @@ E:\>                                           ---------
                                 |-> pvm ab.py -> ab.pyc
                                      |-> ab.pyc
                                      __pycache__/ab.pyc
+pip install <moduleName>
+mac/linux -> pip3 install <moduleName>
 
 '''
+import os
+import sys
+sys.platform
+print(sys.platform)
+print(sys.path)
+obj = os.popen("uname -a")
+print(obj.read())
