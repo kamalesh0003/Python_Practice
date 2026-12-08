@@ -339,3 +339,200 @@ print(e1['eplace']['p3'])
 #--------- =========
 #    [key][nestedValue]
 #
+devices = [{'id':'R1','name':'routerA','config':'/etc/f1'},
+           {'id':'R2','name':'routerB','config':'/etc/f2'},
+           {'id':'R3','name':'routerC','config':'/etc/f3'}]
+
+# Q1. determine the devices type
+# Q2. display /etc/f2 file
+# Q3. modify  /etc/f3 -> /etc/lib/f3.cfg
+# Q4. add new key called device_status - initialize bool value
+print(type(devices)) # Q1
+print(devices[1]['config']) # Q2
+devices[2]['config'] = '/etc/lib/f3.cfg' # Q3
+for device in devices:
+  device['device_status'] = False # Q4
+print(devices)
+
+guest= [{'host':'rhl5'},{'host':'rhl6'},{'host':'rhl7'}]
+print(type(guest))
+print(guest[0]['host'])
+print(guest[1]['host'])
+print(guest[2]['host'])
+guest={'host':['rhl5','rhl6','rhl7']}
+print(guest['host'][0])
+print(guest['host'][1])
+print(guest['host'][2])
+#-----------------------------------------------------------------------
+print("------------------------------------------------------------")
+# [Instance-Host]
+#  - OS name
+#  - vm.cfg
+#  - IPAddress
+#  - portNumber
+
+# list of dict
+
+# dict of list
+
+# Example of list of dict
+instances = [{'host':'rhl5','os':'linux','vm_cfg':'/etc/vm1.cfg','ip':'10.0.0.1','port':22},
+             {'host':'rhl6','os':'linux','vm_cfg':'/etc/vm2.cfg','ip':'10.0.0.2','port':22},
+             {'host':'rhl7','os':'linux','vm_cfg':'/etc/vm3.cfg','ip':'10.0.0.3','port':22}]
+print(instances)    
+# calling inside the list of dict
+print(instances[0]['host'])
+print(instances[1]['host'])
+print(instances[2]['host'])
+# Example of dict of list
+instances_dict = {'host':['rhl5','rhl6','rhl7'],
+                  'os':['linux','linux','linux'],
+                  'vm_cfg':['/etc/vm1.cfg','/etc/vm2.cfg','/etc/vm3.cfg'],
+                  'ip':['10.0.0.1','10.0.0.2','10.0.0.3'],
+                  'port':[22,22,22]}
+print(instances_dict)
+#calling inside the dict of list
+print(instances_dict['host'][0])
+print(instances_dict['host'][1])
+print(instances_dict['host'][2])
+
+# Java Script Object Notation - JSON
+# -----------------------------------
+# Client --------request--->--------- Server --->----- serverscripts
+#                                                       |
+#  ---------------------<-------------------------------|
+#            response  1. Webpage <html>+{{data}}..</html>
+#            response  2. Data Only - JSON
+#
+# python  ------------------- json
+# int,float                   int,float
+#  str                        str
+# True False                   true false
+# None                          nil
+# list  <----------------------> array
+# tuple ------------------------> array (mutable)
+# dict <-------------------------> object {'key':Value}
+
+import json
+
+# from json to python
+# json.loads(input_json) ->convert_to python
+
+# from python -> json
+# json.dumps(input_python) ->output_to json
+
+d={'K1':('D1','D2','D3'),'K2':[10,20,30],'K3':{'K1':'V1','K2':'V2'}}
+print(type(d))
+js = json.dumps(d) # convert to json
+print(type(js))
+print(js)
+
+# from json to python
+py = json.loads(js)
+print(type(py))
+print(py)
+json.dumps(d,indent=2) # convert to json
+print(json.dumps(d,indent=2))
+#-----------------------------------------------------------------------------
+print("------------------------------------------------------------")
+# set  - Collection of unordered items
+# ----
+#   |-> is not index based
+#   |-> is not key:value pair
+#   |-> not allows duplicate item
+
+print(type({}))
+
+s = {'K1','K2',10,20,10,10,10,20,10,10,'K1','V1','K2'}
+print(type(s),len(s))
+print(s)
+L = ['data1','data2','data2','data2','data3','data3']
+print(len(L))
+print(set(L))  # convert list to set to remove duplicates
+print(len(set(L)))  # length of unique items in the list
+s={'D1','D2'}
+s.add('D3') # setname.add(Single)
+s.update(['D4','D5','D3']) # setname.update(collection)
+print(s)
+s={'D1',10,20,30,40,50}
+s.remove(10) # 1
+s.discard(30) # 2
+s.pop()
+print(s)
+log1 = ['systemd','init','apache2','httpd']
+log2 = ['init','apache2','prometheus','winutils']
+
+set(log1) # typecast to set
+set(log2) # typecast to set
+
+# union
+# intersection
+# difference
+# symmetric_difference
+print(set(log1).union(set(log2)))  # union
+print(set(log1).intersection(set(log2)))  # intersection
+print(set(log1).difference(set(log2)))  # difference
+print(set(log1).symmetric_difference(set(log2)))  # symmetric_difference
+
+#-----------------------------------------------------------------------------
+print("------------------------------------------------------------")
+
+## module
+#  ----------
+#  |->existing python code/file
+#  |->Code resuable
+# ex: json requests pprint ...
+
+'''
+E:\> dir {Enter}
+<empty> - There is no file
+E:\> notepad ab.py # create a new python
+
+file: E:\ab.py
+-------------------
+app = 'flask'
+port = 5000
+-------------------
+E:\> dir {Enter}
+ab.py
+E:\> python ab.py {Enter}
+<empty>
+
+E:\>python {Enter}
+>>>
+>>> import ab   # sourcing / including/loading
+>>> ab.app      # <moduleName>.<member>
+flask
+>>> exit()
+E:\>notepad p1.py
+import ab
+print(ab.app)
+------------------
+E:\>python p1.py
+flask
+E:\> dir
+ab.py <== loadable file
+p1.py <== running file
+
+ab.py
+p1.py
+----------//same directory
+E:\>mkdir Demo
+E:\>cd Demo
+E:\Demo\>notepad p2.py
+import ab
+print(ab.app)
+
+E:\Demo\> python p2.py
+ModuleNotFound 'ab' module
+..............
+
+import module
+|-> 1st test - where module is located ? refer sys.path ->list
+E:\>                                           ---------
+     |->2nd -> if module is exists
+                                |-> pvm ab.py -> ab.pyc
+                                     |-> ab.pyc
+                                     __pycache__/ab.pyc
+
+'''
