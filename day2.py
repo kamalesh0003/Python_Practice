@@ -543,5 +543,4 @@ import sys
 sys.platform
 print(sys.platform)
 print(sys.path)
-obj = os.popen("uname -a")
-print(obj.read())
+print(os.getcwd())  # current working directory
