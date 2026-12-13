@@ -1,0 +1,33 @@
+======================================================================
+              NEW JOINER WELCOME CHECKLIST
+======================================================================
+
+Employee : {{name}} ({{employee_id}})
+Role      : {{role}}
+Department: {{department}}
+Joining   : {{joining_date}}
+Manager   : {{manager}}
+
+Please complete the items below during week one.
+
+BEFORE DAY 1
+  [ ] Confirm joining date with HR
+  [ ] Carry a government photo ID
+  [ ] Review this onboarding pack
+
+DAY 1
+  [ ] Meet reporting manager {{manager}}
+  [ ] Collect laptop / access badge
+  [ ] Set up official email
+  [ ] Read the company code of conduct
+
+WEEK 1
+  [ ] Complete mandatory compliance training
+  [ ] Meet the {{department}} team
+  [ ] Agree 30-day goals with {{manager}}
+  [ ] Confirm emergency contact details with HR
+
+Notes:
+  Generated on {{generated_on}}
+  Pack folder : {{folder_name}}
+======================================================================

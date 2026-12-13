@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : {{employee_id}}
+name            : {{name}}
+department      : {{department}}
+role            : {{role}}
+joining_date    : {{joining_date_iso}}
+joining_display : {{joining_date}}
+manager         : {{manager}}
+folder_name     : {{folder_name}}
+generated_on    : {{generated_on}}
+status          : READY_FOR_ONBOARDING

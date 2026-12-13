@@ -1,0 +1,13 @@
+Employee ID,Name,Department,Role,Joining Date,Manager
+EMP001,Aarav Sharma,Engineering,Software Engineer,2026-12-20,Priya Nair
+EMP002,Diya Patel,HR,HR Coordinator,15-01-2027,Rohan Mehta
+EMP003,Kabir Iyer,Finance,Financial Analyst,2027/02/01,Ananya Rao
+EMP004,Meera Krishnan,IT,System Administrator,12-Feb-2027,Vikram Shah
+EMP005,Arjun Reddy,Sales,Sales Executive,2027-02-10,Sneha Kulkarni
+EMP006,,Engineering,Intern,2027-03-01,Priya Nair
+EMP007,Ravi Kumar,Marketing,Business Analyst,32-13-2026,Priya Nair
+EMP001,Duplicate Person,Engineering,Engineer,2027-01-20,Priya Nair
+,No Id Person,Finance,Analyst,2027-01-25,Ananya Rao
+EMP010,Anika Bose,Operations,Operations Associate,2027-03-15,Deepak Joshi
+EMP011,Vikram 99,Legal,Legal Counsel,2027-04-01,Ananya Rao
+EMP012,Sana Qureshi,Support,Support Specialist,01-04-2027,Deepak Joshi

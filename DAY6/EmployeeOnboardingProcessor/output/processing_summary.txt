@@ -1,0 +1,81 @@
+========================================================================
+EMPLOYEE ONBOARDING — PROCESSING SUMMARY
+========================================================================
+Generated on     : 13 December 2026 10:58:48
+Input file       : /Users/kamkarth/Downloads/DAY6/EmployeeOnboardingProcessor/supporting_files/employees.csv
+Log file         : /Users/kamkarth/Downloads/DAY6/EmployeeOnboardingProcessor/logs/onboarding.log
+Total records    : 12
+Successful       : 7
+Failed           : 5
+
+------------------------------------------------------------------------
+SUCCESSFUL ONBOARDING PACKS
+------------------------------------------------------------------------
+  - EMP001 | Aarav Sharma | Engineering | Software Engineer
+      Manager : Priya Nair
+      Joining : 20 December 2026
+      Folder  : EMP001_Aarav_Sharma
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP002 | Diya Patel | Human Resources | HR Coordinator
+      Manager : Rohan Mehta
+      Joining : 15 January 2027
+      Folder  : EMP002_Diya_Patel
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP003 | Kabir Iyer | Finance | Financial Analyst
+      Manager : Ananya Rao
+      Joining : 01 February 2027
+      Folder  : EMP003_Kabir_Iyer
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP004 | Meera Krishnan | Information Technology | System Administrator
+      Manager : Vikram Shah
+      Joining : 12 February 2027
+      Folder  : EMP004_Meera_Krishnan
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP005 | Arjun Reddy | Sales | Sales Executive
+      Manager : Sneha Kulkarni
+      Joining : 10 February 2027
+      Folder  : EMP005_Arjun_Reddy
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP010 | Anika Bose | Operations | Operations Associate
+      Manager : Deepak Joshi
+      Joining : 15 March 2027
+      Folder  : EMP010_Anika_Bose
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+  - EMP012 | Sana Qureshi | Support | Support Specialist
+      Manager : Deepak Joshi
+      Joining : 01 April 2027
+      Folder  : EMP012_Sana_Qureshi
+      File    : onboarding_letter.txt
+      File    : welcome_checklist.txt
+      File    : employee_profile.txt
+
+------------------------------------------------------------------------
+FAILED / SKIPPED RECORDS
+------------------------------------------------------------------------
+  - Row 7 | EMP006 | Name is required
+  - Row 8 | EMP007 | joining date '32-13-2026' is not a valid date (use YYYY-MM-DD or DD-MM-YYYY)
+  - Row 9 | EMP001 | Duplicate Employee ID 'EMP001' (already used on row 2)
+  - Row 10 | UNKNOWN | Employee ID is required
+  - Row 12 | EMP011 | Name 'Vikram 99' is invalid (use letters, spaces, hyphen or apostrophe)
+
+========================================================================
+End of summary
+========================================================================

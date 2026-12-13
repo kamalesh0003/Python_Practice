@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Anika Bose,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as Operations Associate in the Operations department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP010
+    Full Name          : Anika Bose
+    Department         : Operations
+    Role / Designation : Operations Associate
+    Date of Joining    : 15 March 2027
+    Reporting Manager  : Deepak Joshi
+
+On your first day, please:
+  1. Meet your reporting manager Deepak Joshi.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP010_Anika_Bose
+======================================================================

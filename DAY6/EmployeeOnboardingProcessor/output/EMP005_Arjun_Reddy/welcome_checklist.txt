@@ -1,0 +1,33 @@
+======================================================================
+              NEW JOINER WELCOME CHECKLIST
+======================================================================
+
+Employee : Arjun Reddy (EMP005)
+Role      : Sales Executive
+Department: Sales
+Joining   : 10 February 2027
+Manager   : Sneha Kulkarni
+
+Please complete the items below during week one.
+
+BEFORE DAY 1
+  [ ] Confirm joining date with HR
+  [ ] Carry a government photo ID
+  [ ] Review this onboarding pack
+
+DAY 1
+  [ ] Meet reporting manager Sneha Kulkarni
+  [ ] Collect laptop / access badge
+  [ ] Set up official email
+  [ ] Read the company code of conduct
+
+WEEK 1
+  [ ] Complete mandatory compliance training
+  [ ] Meet the Sales team
+  [ ] Agree 30-day goals with Sneha Kulkarni
+  [ ] Confirm emergency contact details with HR
+
+Notes:
+  Generated on 13 December 2026 10:58
+  Pack folder : EMP005_Arjun_Reddy
+======================================================================

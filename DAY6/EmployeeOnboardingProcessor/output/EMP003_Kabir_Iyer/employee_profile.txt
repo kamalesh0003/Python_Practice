@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP003
+name            : Kabir Iyer
+department      : Finance
+role            : Financial Analyst
+joining_date    : 2027-02-01
+joining_display : 01 February 2027
+manager         : Ananya Rao
+folder_name     : EMP003_Kabir_Iyer
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

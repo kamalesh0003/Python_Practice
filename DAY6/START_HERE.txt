@@ -1,0 +1,12 @@
+DAY6 — Automated Employee Onboarding Document Processor
+=======================================================
+
+1. Open the folder:  EmployeeOnboardingProcessor
+2. Install:          pip install -r requirements.txt
+3. Run:              python app.py
+                     (or double-click run.bat on Windows)
+4. Tests:            python test_app.py
+5. Demo script:      EmployeeOnboardingProcessor/DEMO.md
+6. GitHub upload:    EmployeeOnboardingProcessor/HOW_TO_UPLOAD_TO_GITHUB.md
+
+Then copy your GitHub link into the Excel sheet.

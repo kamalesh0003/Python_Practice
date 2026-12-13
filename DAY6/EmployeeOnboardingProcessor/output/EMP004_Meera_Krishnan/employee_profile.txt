@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP004
+name            : Meera Krishnan
+department      : Information Technology
+role            : System Administrator
+joining_date    : 2027-02-12
+joining_display : 12 February 2027
+manager         : Vikram Shah
+folder_name     : EMP004_Meera_Krishnan
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

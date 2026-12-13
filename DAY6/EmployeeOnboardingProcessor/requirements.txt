@@ -1,0 +1,5 @@
+# Automated Employee Onboarding Document Processor
+# Python 3.9+ recommended.
+
+# Required only when reading .xlsx employee files.
+openpyxl==3.1.5

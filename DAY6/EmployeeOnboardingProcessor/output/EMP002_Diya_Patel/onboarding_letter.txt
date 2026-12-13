@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Diya Patel,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as HR Coordinator in the Human Resources department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP002
+    Full Name          : Diya Patel
+    Department         : Human Resources
+    Role / Designation : HR Coordinator
+    Date of Joining    : 15 January 2027
+    Reporting Manager  : Rohan Mehta
+
+On your first day, please:
+  1. Meet your reporting manager Rohan Mehta.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP002_Diya_Patel
+======================================================================

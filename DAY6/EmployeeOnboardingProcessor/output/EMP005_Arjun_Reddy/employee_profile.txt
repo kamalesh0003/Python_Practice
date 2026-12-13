@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP005
+name            : Arjun Reddy
+department      : Sales
+role            : Sales Executive
+joining_date    : 2027-02-10
+joining_display : 10 February 2027
+manager         : Sneha Kulkarni
+folder_name     : EMP005_Arjun_Reddy
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

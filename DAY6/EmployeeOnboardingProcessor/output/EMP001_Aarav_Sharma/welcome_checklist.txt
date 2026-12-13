@@ -1,0 +1,33 @@
+======================================================================
+              NEW JOINER WELCOME CHECKLIST
+======================================================================
+
+Employee : Aarav Sharma (EMP001)
+Role      : Software Engineer
+Department: Engineering
+Joining   : 20 December 2026
+Manager   : Priya Nair
+
+Please complete the items below during week one.
+
+BEFORE DAY 1
+  [ ] Confirm joining date with HR
+  [ ] Carry a government photo ID
+  [ ] Review this onboarding pack
+
+DAY 1
+  [ ] Meet reporting manager Priya Nair
+  [ ] Collect laptop / access badge
+  [ ] Set up official email
+  [ ] Read the company code of conduct
+
+WEEK 1
+  [ ] Complete mandatory compliance training
+  [ ] Meet the Engineering team
+  [ ] Agree 30-day goals with Priya Nair
+  [ ] Confirm emergency contact details with HR
+
+Notes:
+  Generated on 13 December 2026 10:58
+  Pack folder : EMP001_Aarav_Sharma
+======================================================================

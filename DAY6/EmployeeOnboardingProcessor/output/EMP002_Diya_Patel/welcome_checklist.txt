@@ -1,0 +1,33 @@
+======================================================================
+              NEW JOINER WELCOME CHECKLIST
+======================================================================
+
+Employee : Diya Patel (EMP002)
+Role      : HR Coordinator
+Department: Human Resources
+Joining   : 15 January 2027
+Manager   : Rohan Mehta
+
+Please complete the items below during week one.
+
+BEFORE DAY 1
+  [ ] Confirm joining date with HR
+  [ ] Carry a government photo ID
+  [ ] Review this onboarding pack
+
+DAY 1
+  [ ] Meet reporting manager Rohan Mehta
+  [ ] Collect laptop / access badge
+  [ ] Set up official email
+  [ ] Read the company code of conduct
+
+WEEK 1
+  [ ] Complete mandatory compliance training
+  [ ] Meet the Human Resources team
+  [ ] Agree 30-day goals with Rohan Mehta
+  [ ] Confirm emergency contact details with HR
+
+Notes:
+  Generated on 13 December 2026 10:58
+  Pack folder : EMP002_Diya_Patel
+======================================================================

@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Meera Krishnan,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as System Administrator in the Information Technology department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP004
+    Full Name          : Meera Krishnan
+    Department         : Information Technology
+    Role / Designation : System Administrator
+    Date of Joining    : 12 February 2027
+    Reporting Manager  : Vikram Shah
+
+On your first day, please:
+  1. Meet your reporting manager Vikram Shah.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP004_Meera_Krishnan
+======================================================================

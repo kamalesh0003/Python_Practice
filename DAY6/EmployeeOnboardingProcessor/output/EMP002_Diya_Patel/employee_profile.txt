@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP002
+name            : Diya Patel
+department      : Human Resources
+role            : HR Coordinator
+joining_date    : 2027-01-15
+joining_display : 15 January 2027
+manager         : Rohan Mehta
+folder_name     : EMP002_Diya_Patel
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

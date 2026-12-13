@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Kabir Iyer,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as Financial Analyst in the Finance department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP003
+    Full Name          : Kabir Iyer
+    Department         : Finance
+    Role / Designation : Financial Analyst
+    Date of Joining    : 01 February 2027
+    Reporting Manager  : Ananya Rao
+
+On your first day, please:
+  1. Meet your reporting manager Ananya Rao.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP003_Kabir_Iyer
+======================================================================

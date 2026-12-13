@@ -1,0 +1,33 @@
+======================================================================
+              NEW JOINER WELCOME CHECKLIST
+======================================================================
+
+Employee : Kabir Iyer (EMP003)
+Role      : Financial Analyst
+Department: Finance
+Joining   : 01 February 2027
+Manager   : Ananya Rao
+
+Please complete the items below during week one.
+
+BEFORE DAY 1
+  [ ] Confirm joining date with HR
+  [ ] Carry a government photo ID
+  [ ] Review this onboarding pack
+
+DAY 1
+  [ ] Meet reporting manager Ananya Rao
+  [ ] Collect laptop / access badge
+  [ ] Set up official email
+  [ ] Read the company code of conduct
+
+WEEK 1
+  [ ] Complete mandatory compliance training
+  [ ] Meet the Finance team
+  [ ] Agree 30-day goals with Ananya Rao
+  [ ] Confirm emergency contact details with HR
+
+Notes:
+  Generated on 13 December 2026 10:58
+  Pack folder : EMP003_Kabir_Iyer
+======================================================================

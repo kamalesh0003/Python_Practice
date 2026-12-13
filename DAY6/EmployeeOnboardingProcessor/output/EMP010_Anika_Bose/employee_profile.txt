@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP010
+name            : Anika Bose
+department      : Operations
+role            : Operations Associate
+joining_date    : 2027-03-15
+joining_display : 15 March 2027
+manager         : Deepak Joshi
+folder_name     : EMP010_Anika_Bose
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

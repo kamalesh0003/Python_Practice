@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Aarav Sharma,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as Software Engineer in the Engineering department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP001
+    Full Name          : Aarav Sharma
+    Department         : Engineering
+    Role / Designation : Software Engineer
+    Date of Joining    : 20 December 2026
+    Reporting Manager  : Priya Nair
+
+On your first day, please:
+  1. Meet your reporting manager Priya Nair.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP001_Aarav_Sharma
+======================================================================

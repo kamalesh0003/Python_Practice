@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: {{generated_on}}
+
+Dear {{name}},
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as {{role}} in the {{department}} department.
+
+Please find your joining details below.
+
+    Employee ID        : {{employee_id}}
+    Full Name          : {{name}}
+    Department         : {{department}}
+    Role / Designation : {{role}}
+    Date of Joining    : {{joining_date}}
+    Reporting Manager  : {{manager}}
+
+On your first day, please:
+  1. Meet your reporting manager {{manager}}.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: {{folder_name}}
+======================================================================

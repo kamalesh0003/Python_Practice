@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING PROFILE
+============================
+
+employee_id     : EMP012
+name            : Sana Qureshi
+department      : Support
+role            : Support Specialist
+joining_date    : 2027-04-01
+joining_display : 01 April 2027
+manager         : Deepak Joshi
+folder_name     : EMP012_Sana_Qureshi
+generated_on    : 13 December 2026 10:58
+status          : READY_FOR_ONBOARDING

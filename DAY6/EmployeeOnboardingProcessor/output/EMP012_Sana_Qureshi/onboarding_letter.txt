@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Sana Qureshi,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as Support Specialist in the Support department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP012
+    Full Name          : Sana Qureshi
+    Department         : Support
+    Role / Designation : Support Specialist
+    Date of Joining    : 01 April 2027
+    Reporting Manager  : Deepak Joshi
+
+On your first day, please:
+  1. Meet your reporting manager Deepak Joshi.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP012_Sana_Qureshi
+======================================================================

@@ -1,0 +1,36 @@
+======================================================================
+              EMPLOYEE ONBOARDING WELCOME LETTER
+======================================================================
+
+Date: 13 December 2026 10:58
+
+Dear Arjun Reddy,
+
+Welcome to the organisation. We are pleased to confirm your onboarding
+as Sales Executive in the Sales department.
+
+Please find your joining details below.
+
+    Employee ID        : EMP005
+    Full Name          : Arjun Reddy
+    Department         : Sales
+    Role / Designation : Sales Executive
+    Date of Joining    : 10 February 2027
+    Reporting Manager  : Sneha Kulkarni
+
+On your first day, please:
+  1. Meet your reporting manager Sneha Kulkarni.
+  2. Complete workstation and access setup with the IT helpdesk.
+  3. Read the welcome checklist saved in your onboarding folder.
+  4. Keep this letter for your records.
+
+We look forward to working with you.
+
+Warm regards,
+Human Resources
+Onboarding Automation Desk
+
+----------------------------------------------------------------------
+This letter was generated automatically from the onboarding template.
+Folder: EMP005_Arjun_Reddy
+======================================================================
