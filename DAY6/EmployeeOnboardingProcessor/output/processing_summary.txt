@@ -1,9 +1,9 @@
 ========================================================================
 EMPLOYEE ONBOARDING — PROCESSING SUMMARY
 ========================================================================
-Generated on     : 13 December 2026 10:58:48
-Input file       : /Users/kamkarth/Downloads/DAY6/EmployeeOnboardingProcessor/supporting_files/employees.csv
-Log file         : /Users/kamkarth/Downloads/DAY6/EmployeeOnboardingProcessor/logs/onboarding.log
+Generated on     : 14 December 2026 12:33:55
+Input file       : /Users/kamkarth/Downloads/Python_Practice/DAY6/EmployeeOnboardingProcessor/supporting_files/employees.csv
+Log file         : /Users/kamkarth/Downloads/Python_Practice/DAY6/EmployeeOnboardingProcessor/logs/onboarding.log
 Total records    : 12
 Successful       : 7
 Failed           : 5
